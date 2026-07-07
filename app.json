@@ -1,14 +1,15 @@
 {
   "expo": {
-    "name": "bug-reproduction",
-    "slug": "bug-reproduction",
+    "name": "RNSVGFilters Xcode 27 Repro",
+    "slug": "rnsvgfilters-xcode27-repro",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "bugreproduction",
+    "scheme": "rnsvgfiltersxcode27repro",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "bundleIdentifier": "com.example.rnsvgfiltersxcode27repro"
     },
     "android": {
       "adaptiveIcon": {
